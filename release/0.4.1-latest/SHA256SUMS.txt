@@ -1,2 +1,0 @@
-726f0125898f9637a78d9d826930388188eb690a737b3cd6b7e85f89d6e714ee  CCSwitch-Tester-0.4.1-x64-setup.exe
-46f09bd46fddcfefb586a5125a02b395c13d1c5c0c325697b47db48e68f6d2ca  CCSwitch-Tester-0.4.1-x64-portable.exe
