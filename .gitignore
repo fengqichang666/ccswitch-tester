@@ -4,3 +4,5 @@ release/
 *.png
 *.log
 .tmp-user-data*/
+mobile/node_modules/
+mobile/dist/
